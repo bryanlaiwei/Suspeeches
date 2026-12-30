@@ -20,7 +20,7 @@ Fake it till you make it, out loud! Join conversations where AI characters can s
 </p>
 
 > [!NOTE]
-> Built within an afternoon at **LarpHacks 2026**. Everyone in the game is made up, and it's for practice and fun only. Please don't larp on real people, unless you can ace the game.
+> Built at **LarpHacks 2026**. Everyone in the game is made up, and it's for practice and fun only. Please don't larp on real people, unless you can ace the game.
 
 ## The problem
 
