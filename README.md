@@ -2,7 +2,7 @@
   <img src="docs/suspeeches-mark.svg" alt="Suspeeches" width="96" />
 </p>
 
-# [Suspeeches](https://suspeeches.vercel.app)
+# Suspeeches
 
 Fake it till you make it, out loud! Join conversations where AI characters can smell a larp from a mile away. A sus-meter on their head shows how suspicious you are, and trust me, you don't want it to reach 100%.
 
